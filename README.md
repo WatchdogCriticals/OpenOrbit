@@ -1,6 +1,6 @@
-# OpenOrbit — DyamicIsland For Windows
+# OpenOrbit — Vibecoded DyamicIsland For Windows
 
-`orbit.exe` is **Orbit 1.5.0 — "Dynamic Island for Windows"**, a Tauri 2 desktop app
+`Orbit` is **Orbit 1.5.0 — "Dynamic Island for Windows"**, a Tauri 2 desktop app
 written in Rust with a React + Vite frontend. This folder holds everything that was
 recovered from the binary and turned back into readable source.
 
