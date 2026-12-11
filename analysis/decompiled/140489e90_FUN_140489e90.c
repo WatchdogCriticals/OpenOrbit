@@ -1,0 +1,10 @@
+// FUN_140489e90 @ 140489e90 size=29
+
+void FUN_140489e90(undefined8 *param_1)
+
+{
+  _seh_filter_exe(*(undefined4 *)*param_1,param_1);
+  return;
+}
+
+

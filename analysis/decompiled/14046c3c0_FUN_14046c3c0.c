@@ -1,0 +1,14 @@
+// FUN_14046c3c0 @ 14046c3c0 size=32
+
+void FUN_14046c3c0(undefined8 param_1)
+
+{
+  code *pcVar1;
+  
+  FUN_14046bfb0("attempt to divide by zero",0x33,param_1);
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)invalidInstructionException();
+  (*pcVar1)();
+}
+
+

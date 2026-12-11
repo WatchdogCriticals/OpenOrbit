@@ -1,0 +1,18 @@
+// FUN_140384f3e @ 140384f3e size=65
+
+int FUN_140384f3e(longlong param_1)
+
+{
+  int iVar1;
+  HANDLE hHeap;
+  
+  iVar1 = FUN_14041ee4c(param_1 + 0x28);
+  if (iVar1 == 0) {
+    FUN_140384eae((LPVOID)(param_1 + -8));
+    hHeap = GetProcessHeap();
+    HeapFree(hHeap,0,(LPVOID)(param_1 + -8));
+  }
+  return iVar1;
+}
+
+

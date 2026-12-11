@@ -1,0 +1,204 @@
+0x48ba80	LaunchMediaPlayeplayToggleIntExtDisplayToggleIntLaunchScreenSavedBacklightToggleKeyboardBacklighvacyScreenTogglePrivacyScreenTogRACT
+0x48c150	zoom-hotkeys-enasEnabled
+0x48c440	notifSaveHistorynotifBlockedAppsbatteryThresholdnotificationsEnatifyPeekDurationspotifyPeekDuratitorCpuThresholdmonitorCpuThreshitorRamThresholdmonitorRamThresh
+0x48c5ce	o@CurrentBrightness
+0x48cc80	ai_open_in_browsbrightness_refresh
+0x48ccb0	privacy_settingsnotif_open_privacess
+0x48cce0	notif_request_acopen_main_windowbt_open_settingsmonitor_snapshotbrightness_state
+0x48ee7f	firstvideolightworldmediawhitecloseblackrightsmallbooksplacemusicfieldorderpointvalueleveltableboardhousegroupworksyearsstatetodaywaterstartstyledeathpowerphonenighterrorinputabouttermstitletoolsevent
+0x4905c7	thingseffectfieldsstatesofficevisualeditorvolumeReportmuseummoviesparentaccessmostlymother" id="marketgroundchancesurveybeforesymbolmomentspeechmotioninsidematterCenterobjectexistsmiddleEuropegrowthle
+0x4908e7	mostloadedChangereturnstringreloadMobileincomesupplySourceordersviewed&nbsp;courseAbout island<html cookiename="amazonmodernadvicein</a>: The dialoghousesBEGIN MexicostartscentreheightaddingIslandasse
+0x490c79	msboughtfamousgooglelongeri++) {israelsayingdecidehome">headerensurebranchpiecesblock;statedtop"><racingresize--&gt;pacitysexualbureau.jpg" 10,000obtaintitlesamount, Inc.comedymenu" lyricstoday.indeed
+0x490ec1	System DavidcancertablesprovedApril reallydriveritem">more">boardscolorscampusfirst || [];media.guitarfinishwidth:showedOther .php" assumelayerswilsonstoresreliefswedenCustomeasily your String
+0x493cbe	rsmusicalagainstserving})();
+0x4940ef	islandsnotableborder:list ofcarried100,000</h3>
+0x4947a6	ingHe alsoIslandsAcademy
+0x494a53	<!--towardsRecordsPrivateForeignPremierchoicesVirtualreturnsCommentPoweredinline;povertychamberLiving volumesAnthonylogin" RelatedEconomyreachescuttinggravitylife inChapter-shadowNotable</td>
+0x496b31	mmentssoftwarecompletecalendarplatformarticlesrequiredmovementquestionbuildingpoliticspossiblereligionphysicalfeedbackregisterpicturesdisabledprotocolaudiencesettingsactivityelementslearninganythingab
+0x49801a	bliconosotroshistoriapresentemillonesmediantepreguntaanteriorrecursosproblemasantiagonuestrosopini
+0x499825	ter theequationsdownload.regularlydeveloperabove thelinked tophenomenaperiod oftooltip">substanceautomaticaspect ofAmong theconnectedestimatesAir Forcesystem ofobjectiveimmediatemaking itpaintingsconq
+0x499994	came fromwere usednote thatreceivingExecutiveeven moreaccess tocommanderPoliticalmusiciansdeliciousprisonersadvent ofUTF-8" /><![CDATA[">ContactSouthern bgcolor="series of. It was in Europepermittedva
+0x49a4aa	After , but theMuseum oflouisiana(from theminnesotaparticlesa processDominicanvolume ofreturningdefensive00px|righmade frommouseover" style="states of(which iscontinuesFranciscobuilding without awith 
+0x49b571	  conversionabout the </p></div>integrated" lang="enPortuguesesubstituteindividualimpossiblemultimediaalmost allpx solid #apart fromsubject toin Englishcriticizedexcept forguidelinesoriginallyremarkab
+0x49d67f	sByTagName(.jpg" alt="1px solid #.gif" alt="transparentinformationapplication" onclick="establishedadvertising.png" alt="environmentperformanceappropriate&amp;mdash;immediately</strong></rather thante
+0x4a0407	tion<img class="organisationcivilization19th centuryarchitectureincorporated20th century-container">most notably/></a></div>notification'undefined')Furthermore,believe thatinnerHTML = prior to thedram
+0x4a0834	h="navigation">compensationchampionshipmedia="all" violation ofreference toreturn true;Strict//EN" transactionsinterventionverificationInformation difficultiesChampionshipcapabilities<![endif]-->}
+0x4a10a0	nomicalhuman beingsname of the are found inare based onsmaller thana person whoexpansion ofarguing thatnow known asIn the earlyintermediatederived fromScandinavian</a></div>
+0x4a147e	Itestimonialsfound in therequired to and that thebetween the was designedconsists of considerablypublished bythe languageConservationconsisted ofrefer to theback to the css" media="People from availab
+0x4a4598	<div style="almost alwaysare currentlyexpression ofphilosophy offor more thancivilizationson the islandselectedIndexcan result in" value="" />the structure /></a></div>Many of thesecaused by theof the
+0x4a6897	<meta " href="http://"><span class="members of the window.locationvertical-align:/a> | <a href="<!doctype html>media="screen" <option value="favicon.ico" />
+0x4aa633	osition:" border="0" width="rel="shortcut icon" h6><ul><li><a href="  <meta http-equiv="css" media="screen" responsible for the " type="application/" style="background-html; charset=utf-8" allowtransp
+0x4ab4fc	<input type="hidden" language="JavaScript"  document.getElementsBg="0" cellspacing="0" ype="text/css" media="type='text/javascript'with the exception of ype="text/css" rel="st height="1" width="1" ='+
+0x4bdd48	global_hotkey_app
+0x4bdd85	t" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda
+0x4bddfb	(Found empty token while parsing hotkey: 
+0x4bde27	Invalid hotkey format: "
+0x4bde40	b", an hotkey should have the modifiers first and only one main key, for example: "Shift + Alt + K"
+0x4bdef6	z" as a valid HotKey Code, if you feel like it should be, please report this to https://github.com/tauri-apps/global-hotkey
+0x4bdf72	.Unexpected empty token while parsing hotkey: "
+0x4bdfa5	"Unexpected hotkey string format: "
+0x4bdfc9	I", a hotkey should have the modifiers first and only contain one main key
+0x4be015	Unable to register hotkey: 
+0x4be033	Failed to unregister hotkey: 
+0x4be070	Failed to watch media key event~\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hashbrown-0.17.1\src\raw.rs
+0x4be900	recondition FailedPayload Too LargeURI Too LongUnsupported Media TypeRange Not SatisfiableExpectation FailedI'm a teapotMisdirected RequestUnprocessable EntityLockedFailed DependencyToo EarlyUpgrade R
+0x4c0d20	Software\Microsoft\Windows\CurrentVersion\Internet SettingsProxyEnableProxyServerProxyOverride
+0x4e0c30	rchBrowserStopLaunchApp1LaunchApp2LaunchMailMediaPlayPauseMediaSelectMediaStopMediaTrackNextMediaTrackPreviousSleepVolumeDownVolumeMuteVolumeUpHiraganaKatakanaCtrl+Shift+Alt+Meta+Super+Hyper+AltGrCrSe
+0x4e0cf8	lEraseEofExSelAcceptAttnCancelExecutePlaySelectAlphanumericCodeInputFinalModeModeChangeProcessJunjaModeHankakuRomajiZenkakuLaunchApplication1LaunchApplication2LaunchMediaPlayerMediaApps
+0x4e14c8	eFnFnLockEjectPowerAudioVolumeDownAudioVolumeMuteAudioVolumeUpWakeUpHyperSuperTurboAbortResumeSuspendAgainFindOpenPropsUnidentifiedBrightnessDownBrightnessUpDisplayToggleIntExtKeyboardLayoutSelectLaun
+0x4e1590	chAssistantLaunchControlPanelLaunchScreenSaverMailForwardMailReplyMailSendMediaFastForwardMediaPauseMediaPlayMediaRecordMediaRewindMicrophoneMuteTogglePrivacyScreenToggleKeyboardBacklightToggleSelectT
+0x4e1720	SingleCandidateHangulModeHanjaModeEisuHiraganaKatakanaKanjiModeZenkakuHankakuSoft1Soft2Soft3Soft4ChannelDownChannelUpMediaCloseNewPrintSaveSpellCheckKey11Key12AudioBalanceLeftAudioBalanceRightAudioBas
+0x4e17e8	sBoostDownAudioBassBoostToggleAudioBassBoostUpAudioFaderFrontAudioFaderRearAudioSurroundModeNextAudioTrebleDownAudioTrebleUpMicrophoneToggleMicrophoneVolumeDownMicrophoneVolumeUpMicrophoneVolumeMuteSp
+0x4e18b0	eechCorrectionListSpeechInputToggleLaunchCalendarLaunchContactsLaunchMusicPlayerLaunchPhoneLaunchSpreadsheetLaunchWebBrowserLaunchWebCamLaunchWordProcessorAppSwitchCallCameraCameraFocusEndCallGoBackGo
+0x4e1a40	1TVInputComponent2TVInputComposite1TVInputComposite2TVInputHDMI1TVInputHDMI2TVInputHDMI3TVInputHDMI4TVInputVGA1TVMediaContextTVNetworkTVNumberEntryTVPowerTVRadioServiceTVSatelliteTVSatelliteBSTVSatell
+0x4e1b08	iteCSTVSatelliteToggleTVTerrestrialAnalogTVTerrestrialDigitalTVTimerAVRInputAVRPowerColorF0RedColorF1GreenColorF2YellowColorF3BlueColorF4GreyColorF5BrownClosedCaptionToggleDimmerDisplaySwapExitFavorit
+0x4e1c98	stantReplayLinkListProgramLiveContentLockMediaAudioTrackMediaLastMediaSkipBackwardMediaSkipForwardMediaStepBackwardMediaStepForwardMediaTopMenuNavigateInNavigateNextNavigateOutNavigatePreviousNextFavo
+0x4e5798	tauri_plugin_global_shortcut::GlobalShortcut<tauri_runtime_wry::Wry<tauri::EventLoopMessage>>tauri_plugin_opener::Opener<tauri_runtime_wry::Wry<tauri::EventLoopMessage>>alloc::sync::Arc<orbit_lib::tim
+0x4e5860	ers::Timers>alloc::sync::Arc<orbit_lib::monitor::Monitor>tauri::menu::IconMenuItem<tauri_runtime_wry::Wry<tauri::EventLoopMessage>>tauri::menu::CheckMenuItem<tauri_runtime_wry::Wry<tauri::EventLoopMes
+0x4e5b80	dBytesorbit_lib::brightness::Brightnessorbit_lib::notifications::Notificationsorbit_lib::ai::Aiorbit_lib::audio::Audioorbit_lib::media::Mediaorbit_lib::island::IslandStateorbit_lib::lyrics::LyricsCach
+0x4e5c48	eorbit_lib::battery::Batteryorbit_lib::updater::Updaterorbit_lib::settings::SettingsStoreorbit_lib::bluetooth::Bluetoothtauri::tray::TrayIcontauri::image::Image<'_>tauri::scope::Scopestauri::ipc::chan
+0x4e5e50	src\brightness.rs
+0x4e5e62	brightness-statesrc\notifications.rs
+0x4e5e87	notifications-statesrc\audio.rs
+0x4e5ea7	volume-statesrc\timers.rs
+0x4e5ec1	timers-statesrc\monitor.rs
+0x4e5f70	orbit::storageorbit_lib::storagejson.tmp
+0x4ebf12	ProgressridcurrentVersionbodyrawJsonlevelmutedsrc\app_volume.rs
+0x4ebf52	integratedexternaldisplaysunsupportedExternalchangedfromOrbitbrightnessalloweddeniedunsupportedappIdappNametitleiconaccesshistoryappschatgptclaudegeminicurrentsrc\ai.rs
+0x4ec050	availabledeviceisPlayingprogressMsdurationMstrackIdartistalbumartUrlartUrlLargedeviceNamefetchedAtsourceAppcanSkipcanSeeksrc\media.rs
+0x4ec130	playbacktsrc\lyrics.rs
+0x4ec147	syncedLyricsplainLyricsinstrumentaldurationlinesplaincountdownstopwatchidlerunning
+0x4ec1e0	labelstatusaccumulatedMsstartedAtfinishedAttimersnownextId
+0x4ec334	downloadedlastCheckleftcenterrightSettingsislandColoraccentColoropacityoffsetXoffsetYanimationSpeedexpandOnHoverexpandDelaycollapseDelayshowClockislandVisiblelaunchAtStartuponboardedspotifyInIslandspo
+0x4ec3fc	tifyPeekspotifyPeekDurationmediaAllAppsautoHideautoHideAfternotificationsEnablednotifDndnotifDurationnotifSaveHistorynotifBlockedAppshideWindowsBannersaiInOrbitlightModetimerInIslandtimerSoundvolumeHu
+0x4ec4c4	dbrightnessHudbatteryAlertbatteryThresholdbatteryHudbluetoothHudmonitorIntervalMsmonitorCpumonitorRammonitorDiskmonitorNetmonitorTempmonitorInIslandmonitorAlertsmonitorCpuThresholdmonitorRamThresholda
+0x4ec58c	utoUpdateCheckupdateLastChecklyricsEnabledlyricsInIslandislandTintdiscordPresencepaletteRevsrc\settings.rs
+0x4ec628	headphonesspeakermousekeyboardgamepadphonecomputerwatchotheronoffdisabledradiocanToggledevicesscanningnearbysrc\bluetooth.rs
+0x4ecd30	tional-browser-argsadditionalBrowserArgsshadowwindow-effectswindowEffectsincognitoparentproxy-urlproxyUrlzoom-hotkeys-enabledzoomHotkeysEnabledbrowser-extensions-enabledbrowserExtensionsEnableduse-htt
+0x4ed720	AddAdvancedBluetoothBookmarksCautionColorPanelColumnViewComputerEnterFullScreenEveryoneExitFullScreenFlowViewFolderFolderBurnableFolderSmartFollowLinkFreestandingFontPanelGoLeftGoRightHomeIChatTheater
+0x4eddd0	 JsImageworkAreascaleFactorI'm just here for the fieldsWmiMonitorBrightnessInstanceNameCurrentBrightnessActive
+0x4ede70	TimeoutBrightness
+0x4edea8	WmiMonitorBrightnessMethods__Path
+0x4ee898	src\island.rs
+0x4ee8d8	struct Timer with 8 elements
+0x4ee908	struct TimersState with 3 elements
+0x4f2b48	Orbitcom.orbit.islanddefault-src 'self'; script-src 'self'; img-src 'self' data: blob: http://orbitart.localhost https://claude.ai https://www.google.com https://*.gstatic.com; style-src 'self' 'unsaf
+0x4f2c10	e-inline'; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'none'http://loca
+0x4f2cd8	lhost:1420/../disticons/128x128.pngicons/128x128@2x.pnghttps://github.com/ImApon877/orbit/releases/latest/download/latest.jsondW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDgxQTFFNjBDRjRBRDVENz
+0x4f2e28	Orbit 
+0x4f2e31	 Dynamic Island for Windowsorbit__app-acl__allow-ai-currentallow-ai-disconnectai_disconnectai_openallow-ai-open-accountai_open_accountallow-ai-open-appai_open_appallow-ai-open-in-browserai_open_in_bro
+0x4f2ef9	wserallow-battery-statebattery_stateallow-brightness-refreshbrightness_refreshallow-brightness-setbrightness_setallow-brightness-statebrightness_stateallow-bt-open-settingsbt_open_settingsbt_scanallow
+0x4f2fc1	-bt-set-radiobt_set_radiobt_stateallow-get-settingsget_settingsallow-lyrics-getlyrics_getallow-media-commandmedia_commandallow-media-seekmedia_seekallow-media-statemedia_stateallow-monitor-snapshotmon
+0x4f3089	itor_snapshotallow-monitor-watchmonitor_watchallow-music-volume-getmusic_volume_getallow-music-volume-setmusic_volume_setallow-notif-clearallow-notif-deletenotif_deleteallow-notif-opennotif_openallow-
+0x4f3151	notif-open-privacy-settingsnotif_open_privacy_settingsallow-notif-request-accessnotif_request_accessallow-notif-statenotif_stateallow-open-main-windowopen_main_windowallow-reset-settingsreset_settings
+0x4f3219	allow-restart-apprestart_appallow-set-island-idleset_island_idleallow-set-island-rectset_island_rectallow-shortcut-statusshortcut_statustimer_addallow-timer-createtimer_createallow-timer-deletetimer_d
+0x4f32e1	eleteallow-timer-dismisstimer_dismissallow-timer-pausetimer_pauseallow-timer-resettimer_resetallow-timer-starttimer_startallow-timers-statetimers_stateallow-update-checkallow-update-installupdate_inst
+0x4f33a9	allallow-update-settingsupdate_settingsallow-update-statusallow-volume-setvolume_setallow-volume-set-mutevolume_set_muteallow-volume-statevolume_statedeny-ai-disconnectdeny-ai-open-accountdeny-ai-open
+0x4f3471	-appdeny-ai-open-in-browserdeny-battery-statedeny-brightness-refreshdeny-brightness-setdeny-brightness-statedeny-bt-open-settingsdeny-bt-set-radiodeny-get-settingsdeny-media-commanddeny-media-stateden
+0x4f3539	y-monitor-snapshotdeny-monitor-watchdeny-music-volume-getdeny-music-volume-setdeny-notif-cleardeny-notif-deletedeny-notif-open-privacy-settingsdeny-notif-request-accessdeny-notif-statedeny-open-main-w
+0x4f3601	indowdeny-reset-settingsdeny-restart-appdeny-set-island-idledeny-set-island-rectdeny-shortcut-statusdeny-timer-createdeny-timer-deletedeny-timer-dismissdeny-timer-pausedeny-timer-resetdeny-timer-start
+0x4f36c9	deny-timers-statedeny-update-checkdeny-update-installdeny-update-settingsdeny-update-statusdeny-volume-set-mutedeny-volume-stateallow-is-enabledcorecore:path:defaultcore:event:defaultcore:window:defau
+0x4f4a51	_alldeny-is-registereddeny-register-alldeny-unregister-allallow-reveal-item-in-dirallow-default-urlsdeny-reveal-item-in-dirallow-download-and-installdeny-download-and-installai-barislandplugin:app|bun
+0x4f5750	page--autostartdeltaMsstartnmediapositionMsactionstoreaudiobmonitorbt
+0x4f5918	globalShortcutshortcutslogsisland-hoverupdate-progress
+0x4f5980	orbit_lib::updaterAggiornamenti non disponibili in questa versione.System.Devices.Aep.IsConnectedSystem.ItemNameDisplaySystem.Devices.Aep.ContainerIdai
+0x4f6130	dashboardmusicassistantnotificationssystemsettings
+0x4f6378	openupdatestogglequitupdate-check-requestedControllo del volume non disponibile.Controlli multimediali non disponibili.
+0x4f6469	lyrics request failed: 
+0x4f64a0	orbit_lib::lyricsresponse is not UTF-8
+0x4f64e9	 timer.
+0x4f64f1	Timer non trovato.src\discord.rs
+0x4f6568	orbit::panicorbit_lib::logginghddssdloopback
+0x4f67c9	invalid settings: 
+0x4fc61e	/assets/useIslandMode-BXcQLMjW.js
+0x4febba	/assets/MusicVolume-BO8oB9dK.js
+0x50c142	;/assets/MusicPage-CBa-8rBW.js
+0x5254f0	k/assets/SettingsPage-CnaSAb_D.js
+0x5296c6	/assets/volume-1-CddttIcS.js
+0x52a7bd	/assets/Island-BEqk5ylY.js
+0x52ae71	/assets/brightness--AkPleBn.js
+0x53ced0	error while building Orbit
+0x53d4e8	could not save notification history
+0x53d528	orbit_lib::notificationshttps://chatgpt.com/#settingshttps://claude.ai/settingshttps://myactivity.google.com/product/gemini
+0x53d9c4	bluetooth scan: 
+0x53d9f0	orbit_lib::bluetooth::imp System.Devices.Aep.ProtocolId:="
+0x53da78	bluetooth watcher: 
+0x53dae2	bluetooth radio: 
+0x53dbc8	orbit-settings-saversettings.json
+0x53dbea	settings not saved to 
+0x53dc20	orbit_lib::settingspoisoned window manager
+0x53ed08	GETspotifyspotify.exemsedgemsedge.exemicrosoftedgechromechrome.exefirefoxfirefox.exe308046b0af4a39cboperaopera.exebravebrave.exevivaldivivaldi.exezenzen.exearcarc.exevlcvlc.exemusic.uimusic.ui.exezune
+0x53edd0	musicdeezerdeezer.exetidaltidal.exeapplemusicapplemusic.exeitunesitunes.exe
+0x53f067	Schermo non disponibile.orbit-brightnessfailed to spawn brightness threadPvN@
+0x53f0c8	orbit-brightness-eventsfailed to spawn brightness events thread
+0x53f15f	notif_open rejected an unknown or malformed app id
+0x53f1e8	ms-settings:privacy-notificationsnotifications.jsonorbit-notificationsfailed to spawn notifications thread
+0x53f270	sharedai-stateOrbit AI0blocked a non-web link from an AI page (scheme: 
+0x53f2d8	orbit_lib::aiai-profilesaccounts.google.comaccounts.youtube.commyaccount.google.comogs.google.comconsent.google.comgstatic.comgoogleusercontent.com
+0x53f440	aboutblobApri OrbitImpostazioni
+0x53f48f	Esci da Orbitfailed to spawn audio thread
+0x53f4d0	Posizione non valida.http://orbitart.localhost
+0x53f51b	failed to spawn media thread
+0x53f550	media-state
+0x53f6ad	src\hotkey.rs
+0x53f6d8	orbit_lib::hotkey
+0x53f770	orbit-island-trackerfailed to spawn island tracker thread
+0x53f7c8	closed: island resumeddetected: island paused
+0x53f820	orbit_lib::islandisland-fullscreeninvalid island rectOrbit Island
+0x53f862	failed to re-place island: 
+0x53f92d	https://lrclib.net/Orbit/1.5.0response too large
+0x53f980	--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection,SpareRendererForSitePerProcess,Translate,OptimizationHints,MediaRouter --disable-gpu --disable-gpu-compositingSOFTWARE\Microsoft\Windows 
+0x53fa6d	Durata non valida (da 1 secondo a 100 ore).timers.jsonfailed to spawn timers thread
+0x53fad8	could not save timers
+0x53fb08	orbit_lib::timerstimer-finishedbanner-backup.jsonbattery-statebattery-pluggedbattery-low https://api.deezer.com/search?q=
+0x53fbe5	discord: activity refused: 
+0x53fc20	orbit_lib::discord
+0x53fc7c	\\.\pipe\discord-ipc-
+0x53fcb1	discord: handshake refused (op 
+0x53fcf1	discord: handshake failed: 
+0x53fd60	https://raw.githubusercontent.com/ImApon877/orbit/main/.github/assets/logo.png
+0x53fdcd	1.logORBIT_LOGorbit.log
+0x53fe48	Orbit 1.5.0 started
+0x53fef8	orbit-update-checksettings-changedsettings patch must be an object
+0x53ff70	*rejected settings patch with unknown key '
+0x53ffb8	settings patch too large
+0x53ffd1	failed to place island: 
+0x540020	ms-settings:bluetoothbt-state
+0x54004e	i.ROOT\WMISELECT * FROM WmiMonitorBrightnessEventWmiSetBrightnessGenericgenerico
+0x5400bb	notification-new
+0x540160	orbit_lib::media::imptrack
+0x54017b	media command failed: 
+0x5401c8	#media session manager unavailable: 
+0x540208	Software\Microsoft\Windows\CurrentVersion\Notifications\Settings\
+0x540530	a tuple of size 2a tuple of size 3a tuple of size 4struct PhysicalPositionstruct LogicalSizestruct PhysicalSizestruct NotificationItemstruct AppEntrystruct Storedstruct Rectstruct Recordstruct Timerst
+0x5405f8	ruct TimersStatestruct SettingsHotKeyParseErrorUnrecognizedHotKeyCodeEmptyHotKeyTokenUnexpectedHotKeyFormatFailedToRegisterFailedToUnRegisterAlreadyRegisteredFailedToWatchMediaKeyEventFromUtf8Errorbyt
+0x5444cb	      e.stopImmediatePropagation()
+0x545038	the underlying handle cannot be represented using the types in this cratethe underlying handle is not availableDrmWindowHandleplaneOhosDisplayHandleHaikuDisplayHandleOrbitalDisplayHandleUiKitDisplayHa
+0x5451c8	ndowHandleb_windowb_direct_windowOrbitalWindowHandlewindowUiKitWindowHandleui_viewui_view_controllerAppKitWindowHandlens_viewAndroidNdkWindowHandlea_native_windowWaylandDisplayHandleWaylandWindowHandl
+0x547660	invalid TLS versionsinvalid TLS verification settings
+0x54fab8	EndOfEarlyDataHelloRetryRequestServerHelloDoneMessageHashHandshakeMessagePayloadpeer closed connection without sending TLS close_notify: https://docs.rs/rustls/latest/rustls/manual/_03_howto/index.htm
+0x55e923	UiKitAppKitOrbitalXlibWaylandWin32WinRtWebAndroidNdkHaiku
+0x5673d8	assertion failed: next.is_notified()
+0x568588	mark_pending called when the timer entry is in an invalid state~\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-1.54.1\src\runtime\time\entry.rs
+0x568b28	Timer already fired
+0x568bc8	~\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-1.54.1\src\sync\notify.rs
+0x568d18	A Tokio 1.x context was found, but IO is disabled. Call `enable_io` on the runtime builder to enable IO.A Tokio 1.x context was found, but timers are disabled. Call `enable_time` on the runtime builde
+0x568de0	r to enable timers.assertion failed: self.ref_count() > 0
+0x5693a8	the timer is shutdown, must be called from the context of Tokio runtimetimer is at capacity and cannot create a new entrytimer duration exceeds maximum duration~\.cargo\registry\src\index.crates.io-19
+0x569579	timer error: 
+0x572b00	Windows.Foundation.UriWindows.Management.Deployment.PackageManagerWindows.Networking.Connectivity.NetworkInformationWindows.UI.Notifications.KnownNotificationBindingsWindows.Media.Control.GlobalSystem
+0x572bc8	MediaTransportControlsSessionManagerWindows.System.Power.PowerManagerWindows.Devices.Enumeration.DeviceInformationWindows.Devices.Radios.RadioWindows.Devices.Bluetooth.BluetoothDeviceWindows.Devices.B
+0x572c90	luetooth.BluetoothLEDeviceWindows.Storage.Streams.BufferWindows.UI.Notifications.Management.UserNotificationListenerWindows.Web.Http.Filters.HttpBaseProtocolFilter
+0x5b720c	orbit.pdb
+0x5c585c	SetMonitorBrightness
+0x5c58da	GetMonitorBrightness
+0x5c5e04	CreateWaitableTimerExW
+0x5c5e1e	SetWaitableTimer
+0x5c5ed8	FindFirstVolumeW
+0x5c5eec	FindNextVolumeW
+0x5c5efe	FindVolumeClose
+0x5c5f10	GetVolumePathNamesForVolumeNameW
+0x5c5f44	GetVolumeInformationW
+0x5c610e	ChangeDisplaySettingsExW
+0x5c6518	KillTimer
+0x5c6524	SetTimer

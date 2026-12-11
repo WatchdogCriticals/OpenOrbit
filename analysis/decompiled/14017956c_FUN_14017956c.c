@@ -1,0 +1,38 @@
+// FUN_14017956c @ 14017956c size=162
+
+void FUN_14017956c(ulonglong *param_1,ulonglong param_2)
+
+{
+  ulonglong uVar1;
+  code *pcVar2;
+  uint uVar3;
+  
+  uVar3 = FUN_1403f2d10();
+  if ((param_2 & 1) != 0) {
+    FUN_140178c4b(param_1 + 4);
+  }
+  if ((uVar3 & 1) != 0) {
+    if (param_1[0x150] != 0) {
+      (**(code **)(param_1[0x150] + 0x18))(param_1[0x151]);
+    }
+    param_1[0x150] = 0;
+  }
+  LOCK();
+  uVar1 = *param_1;
+  *param_1 = *param_1 - 0x40;
+  UNLOCK();
+  if (uVar1 >> 6 == 1) {
+    FUN_1401796dc(param_1);
+    return;
+  }
+  if (uVar1 >> 6 == 0) {
+    FUN_14046c120("assertion failed: prev.ref_count() >= 1",0x27,
+                  &PTR_s____cargo_registry_src_index_crat_140569998);
+                    /* WARNING: Does not return */
+    pcVar2 = (code *)invalidInstructionException();
+    (*pcVar2)();
+  }
+  return;
+}
+
+

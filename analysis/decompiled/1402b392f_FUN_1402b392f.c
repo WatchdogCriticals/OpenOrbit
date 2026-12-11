@@ -1,0 +1,41 @@
+// FUN_1402b392f @ 1402b392f size=210
+
+longlong FUN_1402b392f(longlong param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  undefined8 local_88;
+  undefined8 local_80;
+  longlong local_78;
+  longlong local_70;
+  code *local_68;
+  undefined8 *local_60;
+  code *local_58;
+  char *local_50;
+  undefined8 local_48;
+  char *local_40;
+  undefined8 local_38;
+  undefined **local_30;
+  
+  lVar2 = param_1 + 0x28;
+  lVar1 = FUN_1402b2594(param_1,lVar2,param_2,param_3,param_4);
+  if ((lVar1 == 0) && (4 < DAT_1405cbcb8)) {
+    local_70 = param_1 + 0x458;
+    local_60 = &local_88;
+    local_68 = FUN_140021be0;
+    local_58 = FUN_1402b3a06;
+    local_50 = "reqwest::connect::verbose";
+    local_48 = 0x19;
+    local_40 = "reqwest::connect::verbose";
+    local_38 = 0x19;
+    local_30 = &PTR_s____cargo_registry_src_index_crat_14054bbd0;
+    local_88 = param_3;
+    local_80 = param_4;
+    local_78 = lVar2;
+    FUN_1402ad541(&DAT_14054bbb0,&local_70,5);
+  }
+  return lVar1;
+}
+
+
