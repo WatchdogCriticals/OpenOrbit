@@ -206,11 +206,3 @@ Read this before you compare the tree with a real build:
 - No extraction of the app's signing key or any user data was attempted. The
   minisign key in `tauri.conf.json` is the public update key that the binary
   ships with.
-
-## 7. Safety
-
-Nothing was executed. `orbit.exe` was only read: parsed with `pefile`, scanned
-with `capstone`/`objdump`, decompiled by Ghidra in headless mode and mine-read
-for strings. The one exception is Windows Defender, which refused to let a
-*temporary copy* of the file be opened by Java; the decompiler was pointed at the
-original path instead.
