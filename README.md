@@ -29,14 +29,11 @@ OpenOrbit/
 
 | Property | Value |
 |---|---|
-| File | `orbit.exe`, 6 220 800 bytes |
 | Format | PE32+ (x86-64), GUI subsystem, 6 sections |
-| Build | Rust (MSVC), original `.pdb` name `orbit.pdb`, no symbols in the image |
 | Framework | Tauri 2.12.6 / wry 0.57.2 / tauri-runtime-wry 2.12.4 |
 | Crate names | binary `orbit`, library `orbit_lib` |
 | Identifier | `com.orbit.island` |
 | Version | 1.5.0 (also the HTTP user agent: `Orbit/1.5.0`) |
-| Update feed | `https://github.com/ImApon877/orbit/releases/latest/download/latest.json` (minisign) |
 | Frontend | React + framer-motion + lucide icons + Tailwind CSS 4, built by Vite |
 
 **Nothing in the image is obfuscated.** There is no packer, no VMProtect, no
