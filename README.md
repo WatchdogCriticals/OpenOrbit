@@ -1,4 +1,4 @@
-# Orbit — recovered source tree
+# OpenOrbit — DyamicIsland For Windows
 
 `orbit.exe` is **Orbit 1.5.0 — "Dynamic Island for Windows"**, a Tauri 2 desktop app
 written in Rust with a React + Vite frontend. This folder holds everything that was
